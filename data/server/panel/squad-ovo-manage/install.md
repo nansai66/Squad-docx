@@ -106,3 +106,4 @@ nohup "Squad ovo Manage" --config /home/squad/squad1/manage/config.ini &
 ```
 
 > 端到端验证标记 A 20261214-193126
+> 端到端验证标记 B 20261214-193126
