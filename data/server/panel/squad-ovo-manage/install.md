@@ -2,10 +2,10 @@
 
 ## 下载
 
-当前稳定发行版本：**V1.7.3**
+当前稳定发行版本：**V1.8.0**
 
--   [SquadLogParser\_windows \_amd64\_V1.7.3.zip](https://manage.squadovo.cn/download/SquadLogParser_windows_amd64_V1.7.3.zip)
--   [SquadLogParser\_linux \_amd64\_V1.7.3.zip](http://manage.squadovo.cn/download/SquadLogParser_linux_amd64_V1.7.3.zip)
+-   [SquadLogParser\_windows \_amd64\_V1.8.0.zip](https://manage.squadovo.cn/download/SquadLogParser_windows_amd64_V1.8.0.zip)
+-   [SquadLogParser\_linux \_amd64\_V1.8.0.zip](http://manage.squadovo.cn/download/SquadLogParser_linux_amd64_V1.8.0.zip)
 
 ## 安装
 
